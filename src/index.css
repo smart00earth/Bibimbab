@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Inter:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-void text-slate-200 font-body antialiased;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply bg-slate-900/40 backdrop-blur-md border border-cyan-400/20 rounded-2xl shadow-glow;
+  }
+
+  .text-glow {
+    text-shadow: 0 0 12px rgba(66, 98, 255, 0.6), 0 0 32px rgba(66, 98, 255, 0.25);
+  }
+
+  .text-glow-danger {
+    text-shadow: 0 0 12px rgba(255, 153, 153, 0.75), 0 0 32px rgba(252, 185, 0, 0.4);
+  }
+
+  .bg-glow-blob {
+    @apply pointer-events-none absolute rounded-full blur-3xl opacity-30;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(66, 98, 255, 0.3);
+  border-radius: 9999px;
+}
